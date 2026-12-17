@@ -1,3 +1,11 @@
+# 0.4.8
+
+Added basic gamepad support for jump key (some UI functions can cause taint with gamepad, so that may have to wait until a later update for now)
+
+Added option to allow setting the number of jumps required to cast.
+
+Added option to allow a delay (in seconds) while falling before the addon triggers upon a key press
+
 # 0.4.7
 
 12.1.7 toc update

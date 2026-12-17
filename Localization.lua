@@ -64,6 +64,13 @@ if LOCALE == "enUS" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-CLICK to reset your configuration to the defaults for your current class."
 	L["SettingsUseMacroTextLabel"] = "Use Macro Text"
 	L["SpellIDorName"] = "Spell ID or Name"
+	L["SettingsJumpCountLabel"] = "Jumps To Trigger"
+	L["SettingsJumpCountTooltip"] = "Jumps Required"
+	L["SettingsJumpCountTooltipDesc"] = "Number of jump presses in mid-air before triggering (1 = immediate)."
+	L["SettingsDelayLabel"] = "Press Delay (sec)"
+	L["SettingsDelayTooltip"] = "Button Delay"
+	L["SettingsDelayTooltipDesc"] = "Delay in seconds after pressing the jump button before registering."
+
 return end
 
 if LOCALE == "esES" or LOCALE == "esMX" then
@@ -92,6 +99,12 @@ if LOCALE == "esES" or LOCALE == "esMX" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-CLIC para restablecer tu configuración a los valores predeterminados de tu clase actual."
 	L["SettingsUseMacroTextLabel"] = "Usar texto de macro"
 	L["SpellIDorName"] = "ID o nombre del hechizo"
+	L["SettingsJumpCountLabel"] = "Saltos para activar"
+	L["SettingsJumpCountTooltip"] = "Saltos necesarios"
+	L["SettingsJumpCountTooltipDesc"] = "Número de veces que debes pulsar el botón de salto en el aire antes de activar (1 = inmediato)."
+	L["SettingsDelayLabel"] = "Retraso de pulsación (s)"
+	L["SettingsDelayTooltip"] = "Retraso del botón"
+	L["SettingsDelayTooltipDesc"] = "Retraso en segundos después de pulsar el botón de salto antes de registrar la pulsación."
 
 return end
 
@@ -120,6 +133,13 @@ if LOCALE == "deDE" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-KLICK zum Zurücksetzen der Konfiguration auf Standardwerte deiner aktuellen Klasse."
 	L["SettingsUseMacroTextLabel"] = "Makrotext verwenden"
 	L["SpellIDorName"] = "Zauber-ID oder -Name"
+	L["SettingsJumpCountLabel"] = "Sprünge bis zur Auslösung"
+	L["SettingsJumpCountTooltip"] = "Erforderliche Sprünge"
+	L["SettingsJumpCountTooltipDesc"] = "Anzahl der Sprungeingaben in der Luft, bevor die Auslösung erfolgt (1 = sofort)."
+	L["SettingsDelayLabel"] = "Tastendruckverzögerung (Sek.)"
+	L["SettingsDelayTooltip"] = "Tastenverzögerung"
+	L["SettingsDelayTooltipDesc"] = "Verzögerung in Sekunden nach dem Drücken der Sprungtaste, bevor der Tastendruck registriert wird."
+
 return end
 
 if LOCALE == "frFR" then
@@ -148,6 +168,13 @@ if LOCALE == "frFR" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-CLIC pour réinitialiser la configuration aux valeurs par défaut de votre classe actuelle."
 	L["SettingsUseMacroTextLabel"] = "Utiliser le texte de macro"
 	L["SpellIDorName"] = "ID ou nom du sort"
+	L["SettingsJumpCountLabel"] = "Sauts avant déclenchement"
+	L["SettingsJumpCountTooltip"] = "Sauts requis"
+	L["SettingsJumpCountTooltipDesc"] = "Nombre de pressions sur le bouton de saut en plein air avant le déclenchement (1 = immédiat)."
+	L["SettingsDelayLabel"] = "Délai d’appui (s)"
+	L["SettingsDelayTooltip"] = "Délai du bouton"
+	L["SettingsDelayTooltipDesc"] = "Délai en secondes après avoir appuyé sur le bouton de saut avant que l’appui soit enregistré."
+
 return end
 
 if LOCALE == "itIT" then
@@ -175,6 +202,13 @@ if LOCALE == "itIT" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-CLIC per ripristinare la configurazione ai predefiniti della tua classe attuale."
 	L["SettingsUseMacroTextLabel"] = "Usa testo macro"
 	L["SpellIDorName"] = "ID o nome dell'incantesimo"
+	L["SettingsJumpCountLabel"] = "Salti per l'attivazione"
+	L["SettingsJumpCountTooltip"] = "Salti richiesti"
+	L["SettingsJumpCountTooltipDesc"] = "Numero di pressioni del pulsante di salto a mezz'aria prima dell'attivazione (1 = immediata)."
+	L["SettingsDelayLabel"] = "Ritardo pressione (sec)"
+	L["SettingsDelayTooltip"] = "Ritardo del pulsante"
+	L["SettingsDelayTooltipDesc"] = "Ritardo in secondi dopo aver premuto il pulsante di salto prima che la pressione venga registrata."
+
 return end
 
 if LOCALE == "ptBR" then
@@ -202,6 +236,13 @@ if LOCALE == "ptBR" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-CLIQUE para redefinir a configuração para os padrões da sua classe atual."
 	L["SettingsUseMacroTextLabel"] = "Usar texto de macro"
 	L["SpellIDorName"] = "ID ou nome da magia"
+	L["SettingsJumpCountLabel"] = "Saltos para ativar"
+	L["SettingsJumpCountTooltip"] = "Saltos necessários"
+	L["SettingsJumpCountTooltipDesc"] = "Número de vezes que o botão de pulo precisa ser pressionado no ar antes de ativar (1 = imediato)."
+	L["SettingsDelayLabel"] = "Atraso do pressionamento (s)"
+	L["SettingsDelayTooltip"] = "Atraso do botão"
+	L["SettingsDelayTooltipDesc"] = "Atraso em segundos após pressionar o botão de pulo antes que o pressionamento seja registrado."
+
 	-- Note that the EU Portuguese WoW client also
 	-- uses the Brazilian Portuguese locale code.
 return end
@@ -231,6 +272,13 @@ if LOCALE == "ruRU" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-КЛИК для сброса настроек к значениям по умолчанию."
 	L["SettingsUseMacroTextLabel"] = "Использовать текст макроса"
 	L["SpellIDorName"] = "ID или название заклинания"
+	L["SettingsJumpCountLabel"] = "Прыжки для срабатывания"
+	L["SettingsJumpCountTooltip"] = "Необходимое число прыжков"
+	L["SettingsJumpCountTooltipDesc"] = "Количество нажатий кнопки прыжка в воздухе до срабатывания (1 = немедленно)."
+	L["SettingsDelayLabel"] = "Задержка нажатия (сек.)"
+	L["SettingsDelayTooltip"] = "Задержка кнопки"
+	L["SettingsDelayTooltipDesc"] = "Задержка в секундах после нажатия кнопки прыжка, прежде чем нажатие будет зарегистрировано."
+
 return end
 
 if LOCALE == "koKR" then
@@ -258,6 +306,13 @@ if LOCALE == "koKR" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-클릭으로 현재 클래스의 기본값으로 설정 초기화"
 	L["SettingsUseMacroTextLabel"] = "매크로 텍스트 사용"
 	L["SpellIDorName"] = "주문 ID 또는 이름"
+	L["SettingsJumpCountLabel"] = "발동에 필요한 점프 횟수"
+	L["SettingsJumpCountTooltip"] = "필요한 점프 횟수"
+	L["SettingsJumpCountTooltipDesc"] = "발동하기 전에 공중에서 점프 버튼을 눌러야 하는 횟수입니다 (1 = 즉시)."
+	L["SettingsDelayLabel"] = "입력 지연 시간 (초)"
+	L["SettingsDelayTooltip"] = "버튼 지연 시간"
+	L["SettingsDelayTooltipDesc"] = "점프 버튼을 누른 후 입력이 등록되기까지의 지연 시간(초)입니다."
+
 return end
 
 if LOCALE == "zhCN" then
@@ -286,6 +341,13 @@ if LOCALE == "zhCN" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-点击以重置为当前职业默认配置。"
 	L["SettingsUseMacroTextLabel"] = "使用宏文本"
 	L["SpellIDorName"] = "法术 ID 或名称"
+	L["SettingsJumpCountLabel"] = "触发所需跳跃次数"
+	L["SettingsJumpCountTooltip"] = "所需跳跃次数"
+	L["SettingsJumpCountTooltipDesc"] = "触发前在空中需要按下跳跃键的次数（1 = 立即触发）。"
+	L["SettingsDelayLabel"] = "按键延迟（秒）"
+	L["SettingsDelayTooltip"] = "按键延迟"
+	L["SettingsDelayTooltipDesc"] = "按下跳跃键后，到该按键被识别之间的延迟时间（秒）。"
+
 return end
 
 if LOCALE == "zhTW" then
@@ -314,4 +376,11 @@ if LOCALE == "zhTW" then
 	L["SettingsDefaultsButtonTooltipDisabled"] = SHIFT_KEY_TEXT .. "-點擊以重設目前職業的預設配置。"
 	L["SettingsUseMacroTextLabel"] = "使用巨集文字"
 	L["SpellIDorName"] = "法術 ID 或名稱"
+	L["SettingsJumpCountLabel"] = "觸發所需跳躍次數"
+	L["SettingsJumpCountTooltip"] = "所需跳躍次數"
+	L["SettingsJumpCountTooltipDesc"] = "觸發前在空中需要按下跳躍鍵的次數（1 = 立即觸發）。"
+	L["SettingsDelayLabel"] = "按鍵延遲（秒）"
+	L["SettingsDelayTooltip"] = "按鍵延遲"
+	L["SettingsDelayTooltipDesc"] = "按下跳躍鍵後，到該按鍵被識別之間的延遲時間（秒）。"
+	
 return end
